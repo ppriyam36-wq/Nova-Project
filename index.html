@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Nova — web application designer specializing in UI/UX, front-end development, and brand design. Explore her portfolio, services, and get in touch.">
+<meta name="theme-color" content="#0c0c0c">
+<title>Nova — Web & Product Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <button class="logo" data-goto="home">Nova</button>
+  <nav class="nav-links">
+<button class="nav-link" data-goto="home" data-page="home">Home</button>
+<button class="nav-link" data-goto="portfolio" data-page="portfolio">Portfolio</button>
+<button class="nav-link" data-goto="services" data-page="services">Services</button>
+<button class="nav-link" data-goto="about" data-page="about">About</button>
+<button class="nav-cta" data-goto="contact" data-page="contact">Contact</button>
+  </nav>
+</header>
+
+<main>
+
+  <section id="home" class="page">
+    <div class="home-wrap">
+      <div class="home-copy">
+        <h1>Designs by Nova</h1>
+        <p>Nova's portfolio is an expression of her ability to innovate through design. Just as her creations know no bounds, her work embraces the same spirit — elegant, beautiful and functional.</p>
+        <p class="home-quote">— that's the soul of anything made by Nova.</p>
+        <button class="badge-btn" data-goto="contact">Work with Nova</button>
+      </div>
+      <div class="home-media"><img src="images/hero.jpg" alt="Silhouette portrait of Nova"></div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="page page-slate">
+    <div class="about-label" style="padding-top:8vh;">Selected work</div>
+    <div class="grid">
+<button class="thumb" data-idx="0" aria-label="View project: Style Guide in Code — Develop Web Apps"><img src="images/gallery1.jpg" alt="Style Guide in Code" loading="lazy"><span class="thumb-label"><span class="tl-title">Style Guide in Code</span><span class="tl-cat">Develop Web Apps</span></span></button>
+<button class="thumb" data-idx="1" aria-label="View project: Brand & UI Design System — Graphic Design"><img src="images/gallery2.jpg" alt="Brand & UI Design System" loading="lazy"><span class="thumb-label"><span class="tl-title">Brand & UI Design System</span><span class="tl-cat">Graphic Design</span></span></button>
+<button class="thumb" data-idx="2" aria-label="View project: Travel Booking Concept — Design Web Apps"><img src="images/gallery3.jpg" alt="Travel Booking Concept" loading="lazy"><span class="thumb-label"><span class="tl-title">Travel Booking Concept</span><span class="tl-cat">Design Web Apps</span></span></button>
+<button class="thumb" data-idx="3" aria-label="View project: React Storefront Build — Develop Web Apps"><img src="images/gallery4.jpg" alt="React Storefront Build" loading="lazy"><span class="thumb-label"><span class="tl-title">React Storefront Build</span><span class="tl-cat">Develop Web Apps</span></span></button>
+<button class="thumb" data-idx="4" aria-label="View project: Mobile App Wireframes — Design Web Apps"><img src="images/gallery5.jpg" alt="Mobile App Wireframes" loading="lazy"><span class="thumb-label"><span class="tl-title">Mobile App Wireframes</span><span class="tl-cat">Design Web Apps</span></span></button>
+<button class="thumb" data-idx="5" aria-label="View project: Concept Sketch Sheets — Graphic Design"><img src="images/gallery6.jpg" alt="Concept Sketch Sheets" loading="lazy"><span class="thumb-label"><span class="tl-title">Concept Sketch Sheets</span><span class="tl-cat">Graphic Design</span></span></button>
+<button class="thumb" data-idx="6" aria-label="View project: UX Flow Sketching — Design Web Apps"><img src="images/gallery7.jpg" alt="UX Flow Sketching" loading="lazy"><span class="thumb-label"><span class="tl-title">UX Flow Sketching</span><span class="tl-cat">Design Web Apps</span></span></button>
+<button class="thumb" data-idx="7" aria-label="View project: Tablet Prototyping — Design Web Apps"><img src="images/gallery8.jpg" alt="Tablet Prototyping" loading="lazy"><span class="thumb-label"><span class="tl-title">Tablet Prototyping</span><span class="tl-cat">Design Web Apps</span></span></button>
+    </div>
+  </section>
+
+  <section id="services" class="page page-slate">
+    <div class="svc-wrap">
+      <div class="svc-head"><h1>What I do</h1></div>
+      <div class="svc-grid">
+<div class="svc-item"><h3>Design Web Apps</h3><p>Creating intuitive user interfaces for engaging experiences.</p></div>
+<div class="svc-item"><h3>Develop Web Apps</h3><p>Bringing concepts to life with efficient coding practices.</p></div>
+<div class="svc-item"><h3>Develop Web Games</h3><p>Crafting immersive and entertaining web-based games.</p></div>
+<div class="svc-item"><h3>Graphic Design</h3><p>Elevating visuals with stunning illustrations and cohesive branding.</p></div>
+        <div class="svc-foot"><button class="btn" data-goto="contact">Work with Nova</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="page page-slate">
+    <div class="about-wrap">
+      <div class="about-head">
+        <div class="about-label">Hi, I'm Nova</div>
+        <h1>Web Application Designer.</h1>
+      </div>
+      <div class="about-copy">
+        <p>Welcome to my digital canvas, where pixels dance and creativity knows no bounds. As a web designer, I specialize in crafting captivating online experiences that marry form and function seamlessly. With a keen eye for aesthetics and a passion for innovation, I transform concepts into visually stunning, user-friendly websites that leave a lasting impression.</p>
+        <p>My approach is rooted in meticulous attention to detail and a deep understanding of user behavior. Every element on a page should serve a purpose — guiding a visitor's journey or enhancing the overall aesthetic. Explore my portfolio to see a range of projects that showcase my dedication to compelling digital experiences.</p>
+        <button class="btn" data-goto="portfolio">See my work</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="page">
+    <div class="contact-inner">
+      <h1>Let me tell your digital stories</h1>
+      <form class="form-panel" id="contactForm">
+        <div class="field"><label for="fname">First name</label><input id="fname" type="text" required></div>
+        <div class="field"><label for="lname">Last name</label><input id="lname" type="text" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" required></div>
+        <div class="form-foot"><button type="submit" class="btn">Submit</button></div>
+      </form>
+      <div class="contact-meta">
+        <div class="contact-info">
+          <a href="mailto:hello@nova.design">hello@nova.design</a>
+          <span>Remote — available worldwide</span>
+        </div>
+        <div class="social">
+        <a href="#" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.23 10.44 22v-7.03H7.9v-2.9h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22C18.34 21.23 22 17.08 22 12.06Z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c-2.72 0-3.06.01-4.12.06-1.06.05-1.79.22-2.43.47-.66.26-1.22.6-1.77 1.15A4.9 4.9 0 0 0 2.53 5.4c-.25.64-.42 1.37-.47 2.43C2 8.9 2 9.24 2 12s.01 3.1.06 4.17c.05 1.06.22 1.79.47 2.43.26.66.6 1.22 1.15 1.77.55.55 1.11.9 1.77 1.15.64.25 1.37.42 2.43.47C8.94 22 9.28 22 12 22s3.06-.01 4.13-.06c1.06-.05 1.79-.22 2.43-.47.66-.26 1.22-.6 1.77-1.15.55-.55.9-1.11 1.15-1.77.25-.64.42-1.37.47-2.43.05-1.07.06-1.41.06-4.17s-.01-3.1-.06-4.17c-.05-1.06-.22-1.79-.47-2.43a4.9 4.9 0 0 0-1.15-1.77 4.9 4.9 0 0 0-1.77-1.15c-.64-.25-1.37-.42-2.43-.47C15.06 2.01 14.72 2 12 2Zm0 1.8c2.67 0 2.99.01 4.04.06.98.05 1.5.2 1.85.34.47.18.8.4 1.15.75.35.35.57.68.75 1.15.14.36.3.87.34 1.85.05 1.05.06 1.37.06 4.04s-.01 2.99-.06 4.04c-.05.98-.2 1.5-.34 1.85-.18.47-.4.8-.75 1.15-.35.35-.68.57-1.15.75-.36.14-.87.3-1.85.34-1.05.05-1.37.06-4.04.06s-2.99-.01-4.04-.06c-.98-.05-1.5-.2-1.85-.34a3.1 3.1 0 0 1-1.15-.75 3.1 3.1 0 0 1-.75-1.15c-.14-.36-.3-.87-.34-1.85C3.8 14.99 3.8 14.67 3.8 12s0-2.99.06-4.04c.05-.98.2-1.5.34-1.85.18-.47.4-.8.75-1.15.35-.35.68-.57 1.15-.75.36-.14.87-.3 1.85-.34C9.01 3.8 9.33 3.8 12 3.8Zm0 3.05a5.15 5.15 0 1 0 0 10.3 5.15 5.15 0 0 0 0-10.3Zm0 8.5a3.35 3.35 0 1 1 0-6.7 3.35 3.35 0 0 1 0 6.7Zm5.36-8.7a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0Z"/></svg>
+        </a>
+        <a href="#" aria-label="X (Twitter)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.2-9.3L1 2h7l4.8 6.3L18.9 2Zm-1.2 18h1.9L7.4 4h-2l12.3 16Z"/></svg>
+        </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Nova. All rights reserved.</span>
+  <nav class="footer-links">
+<button class="footer-link" data-goto="home">Home</button>
+<button class="footer-link" data-goto="portfolio">Portfolio</button>
+<button class="footer-link" data-goto="services">Services</button>
+<button class="footer-link" data-goto="about">About</button>
+<button class="footer-link" data-goto="contact">Contact</button>
+  </nav>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-top"><button class="modal-close" id="modalClose" aria-label="Close">&times;</button></div>
+    <img id="modalImg" src="" alt="">
+    <div class="modal-body">
+      <div class="modal-cat" id="modalCat"></div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
